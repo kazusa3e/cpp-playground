@@ -17,7 +17,7 @@ configure:
 	cmake --preset=$(preset)
 
 .PHONY: build
-build: configure
+build:
 	cmake --build --preset=$(preset)
 
 .PHONY: test

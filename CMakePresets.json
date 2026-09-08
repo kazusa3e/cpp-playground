@@ -60,7 +60,7 @@
                 "ENABLE_SANITIZERS": "OFF",
                 "BUILD_TESTING": "OFF",
                 "BUILD_EXAMPLES": "OFF",
-                "BUILD_SNIPPETS": "OFF"
+                "BUILD_SNIPPETS": "ON"
             }
         }
     ],
