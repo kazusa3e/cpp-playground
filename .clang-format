@@ -1,0 +1,8 @@
+BasedOnStyle: LLVM
+IndentCaseLabels: true
+BreakTemplateDeclarations: Yes
+AllowShortFunctionsOnASingleLine: InlineOnly
+AllowShortLambdasOnASingleLine: Inline
+ColumnLimit: 100
+PenaltyReturnTypeOnItsOwnLine: 1000
+QualifierAlignment: Left

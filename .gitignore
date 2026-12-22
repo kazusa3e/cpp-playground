@@ -1,0 +1,11 @@
+/build-*/
+/compile_commands.json
+/result
+
+/.direnv/
+/.envrc
+/.nvim.lua
+/.vscode/
+
+/.local/
+/.cache/
